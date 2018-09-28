@@ -1,4 +1,5 @@
 **hook.Run("Clothing.Dev.Equip", player, itemClass, insertData)**
+
 **Description of parameters:**
 * player - The entity of the player **(Variable type - entity)**
 * itemClass - Class of clothes **(Variable type - string)**
@@ -10,6 +11,7 @@ hook.Run("Clothing.Dev.Equip", player.GetAll()[1], "clothing_vest")
 hook.Run("Clothing.Dev.Equip", player.GetAll()[1], "clothing_vest", true)
 ```
 **hook.Run("Clothing.Dev.Drop", player, itemClass, itemRemvoe)**
+
 **Description of parameters:**
 * player - The entity of the player **(Variable type - entity)**
 * itemClass - Class of clothes **(Variable type - string)**
