@@ -10,6 +10,9 @@ hook.Run("Clothing.Dev.Equip", player.GetAll()[1], "clothing_vest")
 -- If you want the garment to be saved after you restart the server or player reconnect
 hook.Run("Clothing.Dev.Equip", player.GetAll()[1], "clothing_vest", true)
 ```
+
+***
+
 **hook.Run("Clothing.Dev.Drop", player, itemClass, itemRemvoe)**
 
 **Description of parameters:**
